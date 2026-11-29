@@ -80,7 +80,7 @@ footer{border-top:2px solid var(--text-main);margin-top:40px;padding:24px 20px;t
 </div>
 <footer>© <span id="yr"></span> MANĀR · <a href="about.html">About</a> · <a href="admin.html">Editors</a></footer>
 <script>
-const POOL='ap-south-1:be40eb5b-9951-44d2-a159-6f2846331267',REGION='ap-south-1',TABLE='Articles';
+const POOL='ap-south-1:ad33aff1-ab87-444c-9106-6103e82eb9ac',REGION='ap-south-1',TABLE='Articles';
 AWS.config.update({region:REGION});
 AWS.config.credentials=new AWS.CognitoIdentityCredentials({IdentityPoolId:POOL},{region:REGION});
 const db=new AWS.DynamoDB.DocumentClient({region:REGION});
