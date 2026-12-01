@@ -1,0 +1,25 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": ["dynamodb:GetItem", "dynamodb:PutItem", "dynamodb:UpdateItem", "dynamodb:DeleteItem", "dynamodb:Scan", "dynamodb:Query"],
+      "Resource": [
+        "arn:aws:dynamodb:ap-south-1:169344407914:table/Articles",
+        "arn:aws:dynamodb:ap-south-1:169344407914:table/ArchivedArticles",
+        "arn:aws:dynamodb:ap-south-1:169344407914:table/Settings",
+        "arn:aws:dynamodb:ap-south-1:169344407914:table/Subscribers"
+      ]
+    },
+    {
+      "Effect": "Allow",
+      "Action": ["s3:PutObject", "s3:GetObject", "s3:DeleteObject"],
+      "Resource": "arn:aws:s3:::manar-media-2026/*"
+    },
+    {
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::manar-media-2026"
+    }
+  ]
+}

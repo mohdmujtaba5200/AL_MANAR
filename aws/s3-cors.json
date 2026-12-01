@@ -1,0 +1,8 @@
+[
+  {
+    "AllowedHeaders": ["*"],
+    "AllowedMethods": ["GET", "PUT"],
+    "AllowedOrigins": ["https://manar.in", "https://www.manar.in"],
+    "ExposeHeaders": ["ETag"]
+  }
+]
